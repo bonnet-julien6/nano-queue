@@ -13,3 +13,4 @@ a { color: inherit; text-underline-offset: 3px; }
 /* rev 15 (2026-12-21): fix defaults (check=103ms, ref=ccc1) */
 /* rev 17 (2026-12-25): update helpers (check=113ms, ref=d4d5) */
 :root { --cli-max-retries-20: 70px; }
+:root { --output-format-22: 198px; }
